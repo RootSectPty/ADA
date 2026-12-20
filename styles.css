@@ -9,3 +9,5 @@
 
 
 
+.language-picker select{min-width:116px;padding:9px 28px 9px 12px;border:1px solid rgba(16,39,70,.2);border-radius:999px;background:#fff;color:var(--navy);font:600 11px var(--sans);cursor:pointer}.language-picker select:hover{border-color:var(--coral)}.language-picker select:focus-visible{outline:2px solid var(--coral);outline-offset:3px}@media(max-width:800px){.language-picker select{min-width:108px;padding:8px 24px 8px 10px}}@media(max-width:600px){.language-picker{align-self:flex-start;margin:10px 0 0}.language-picker select{min-width:140px}}
+.language-control{display:flex;align-items:center;margin-left:4px}.language-control select{min-width:116px;padding:9px 12px;border:1px solid rgba(16,39,70,.2);border-radius:999px;background:#fff;color:var(--navy);font:600 11px var(--sans);cursor:pointer}.language-control select:hover{border-color:var(--coral)}.language-control select:focus-visible{outline:2px solid var(--coral);outline-offset:3px}@media(max-width:800px){.language-control select{min-width:100px;padding:8px 10px}}@media(max-width:600px){.language-control{align-self:flex-start;margin:10px 0 0}.language-control select{min-width:150px}}
